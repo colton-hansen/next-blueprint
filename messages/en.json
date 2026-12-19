@@ -1,0 +1,23 @@
+{
+  "Demo": {
+    "discover": "Discover",
+    "messages": "Messages",
+    "profile": "Profile",
+    "navigation": "Main navigation"
+  },
+  "Template": {
+    "clearInput": "Clear input",
+    "toggleValue": "Value"
+  },
+  "Product": {
+    "searchPlaceholder": "Search...",
+    "filters": "Filters",
+    "anyFormat": "Any format",
+    "anyLevel": "Any level",
+    "anyTime": "Any time",
+    "create": "Create listing"
+  },
+  "Social": {
+    "news": "News"
+  }
+}

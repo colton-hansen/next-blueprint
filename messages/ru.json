@@ -1,0 +1,23 @@
+{
+  "Demo": {
+    "discover": "Объявления",
+    "messages": "Сообщения",
+    "profile": "Профиль",
+    "navigation": "Основная навигация"
+  },
+  "Template": {
+    "clearInput": "Очистить поле",
+    "toggleValue": "Значение"
+  },
+  "Product": {
+    "searchPlaceholder": "Поиск...",
+    "filters": "Фильтры",
+    "anyFormat": "Любой формат",
+    "anyLevel": "Любой уровень",
+    "anyTime": "Любое время",
+    "create": "Создать объявление"
+  },
+  "Social": {
+    "news": "Новости"
+  }
+}

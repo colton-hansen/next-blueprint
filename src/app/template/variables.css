@@ -1,0 +1,9 @@
+main {
+  --page-surface: #000000;
+  --main-surface: #0a0a0a;
+  --sub-surface: #121212;
+  --main-text: #ffffff;
+  --sub-text: #323232;
+  --main-accent: #DCF4CA;
+  --sub-accent: #2C3128;
+}
